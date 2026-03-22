@@ -1,0 +1,81 @@
+Datos curiosos del análisis en general a tomar en cuenta:
+
+• En la vista N° 9 vw_gdp_variation:
+
+🧠 ¿Por qué salen NULL?
+Países como:
+    • South Sudan
+    • Eritrea
+    • Yemen
+
+tienen datos incompletos o inexistentes en muchas series del Banco Mundial debido a:
+    • conflictos
+    • falta de sistemas estadísticos
+    • inestabilidad política
+
+Por ejemplo, en el caso de Eritrea directamente hay indicadores económicos sin datos disponibles en múltiples 
+fuentes.
+
+👉 Esto NO es un error del modelo — es un problema real del dataset.
+
+
+• En la vista N° 10 vw_gdp_vs_policy:
+
+🧠 Lo primero que salta a la vista
+🔴 avg_fiscal_support = 0.0 en muchos casos
+
+Ejemplo:
+    • China 2021 → 0
+    • Japón 2021 → 0
+    • Alemania 2021 → 0
+    • USA 2020 → 0
+
+⚠️ Posibles causas
+1. ❌ Datos realmente nulos o faltantes
+Muchos países no reportan e3_fiscal_measures de forma consistente.
+
+2. ❌ Promediar ceros reales
+Algunos datasets codifican:
+    • 0 = no data
+    • o 0 = sin medidas
+
+👉 Esto distorsiona el análisis
+
+
+• Otras interpretaciones de los datos:
+
+📊 2021
+    • China → políticas muy estrictas (~2.5)
+    • Alemania → también alta restricción
+    • Japón → más moderado
+
+👉 Insight:
+Las principales economías mantuvieron niveles altos de restricciones incluso en 2021.
+
+📊 2020
+    • USA → bajo nivel de confinamiento (~0.77)
+    • China → mucho más estricto (~2.3)
+
+👉 Insight:
+China aplicó políticas mucho más estrictas que Estados Unidos en la fase inicial del COVID.
+
+💰 Fiscal support (interesante)
+    • China 2020 → enorme estímulo
+    • Japón 2020 → también alto
+    • USA 2020 → aparece como 0 (probablemente problema de datos)
+
+👉 Insight:
+Existe evidencia de estímulo fiscal significativo en algunas economías, aunque los datos no son consistentes 
+entre países.
+
+🚨 Problema metodológico importante
+
+No se compararó directamente:
+China → 7,823,687,688 vs Otros → 0
+
+👉 porque probablemente:
+    • hay datos faltantes
+    • no ausencia real de política
+
+
+
