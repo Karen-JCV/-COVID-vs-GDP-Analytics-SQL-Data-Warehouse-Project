@@ -1,6 +1,6 @@
-# 📊 COVID vs GDP Analytics — SQL Data Warehouse Project
+# COVID vs GDP Analytics — SQL Data Warehouse Project
 
-## 📌 Overview
+## Overview
 
 Este proyecto implementa un **Data Warehouse en SQL** diseñado para analizar el impacto de la pandemia de COVID-19 en indicadores económicos globales, especialmente el **PIB (GDP)**.
 
@@ -15,7 +15,7 @@ Se construye una arquitectura completa tipo **ELT (Extract, Load, Transform)** c
 
 ---
 
-## 🏗️ Arquitectura del Proyecto
+## Arquitectura del Proyecto
 
 ```
 STAGING (raw) → CORE (dim/fact) → SEMANTIC LAYER (views) → ANALYTICS
@@ -23,7 +23,7 @@ STAGING (raw) → CORE (dim/fact) → SEMANTIC LAYER (views) → ANALYTICS
 
 ---
 
-## 🧩 1. Staging Layer (Raw Data)
+## 1. Staging Layer (Raw Data)
 
 Tablas diseñadas para ingestión de datos en formato **texto sin transformar**:
 
@@ -52,9 +52,9 @@ Se aplican checks de calidad:
 
 ---
 
-## 🧱 2. Core Layer (Modelo Dimensional)
+## 2. Core Layer (Modelo Dimensional)
 
-### 📌 Dimensiones
+### Dimensiones
 
 #### `dim_country`
 
@@ -72,7 +72,7 @@ Se aplican checks de calidad:
 
 ---
 
-### 📌 Tablas de hechos
+### Tablas de hechos
 
 #### `fct_gdp`
 
@@ -97,7 +97,7 @@ Se aplican checks de calidad:
 
 ---
 
-## 🧹 3. Limpieza y Transformación
+## 3. Limpieza y Transformación
 
 ### 🔹 Procesos clave
 
@@ -126,7 +126,7 @@ Permite:
 
 ---
 
-## 📊 4. Semantic Layer (Views)
+## 4. Semantic Layer (Views)
 
 ### 🔹 Vista base enriquecida
 
@@ -149,7 +149,7 @@ Permite:
 * `vw_global_gdp_growth_kpi`
 * `vw_global_gdp_percapita_growth_kpi`
 
-📌 Nota:
+Nota:
 
 > Los indicadores de crecimiento (%) no son agregables como valores absolutos.
 
@@ -192,11 +192,11 @@ Permite:
 
 ---
 
-## 🔍 5. Consultas Analíticas Avanzadas
+## 5. Consultas Analíticas Avanzadas
 
 El proyecto incluye múltiples queries que responden preguntas clave:
 
-### 📌 Ejemplos
+### Ejemplos
 
 * Evolución del PIB global
 * Caída económica por país
@@ -207,7 +207,7 @@ El proyecto incluye múltiples queries que responden preguntas clave:
 
 ---
 
-## 🧠 6. Lógica Avanzada en SQL
+## 6. Lógica Avanzada en SQL
 
 ### 🔹 Function
 
@@ -283,7 +283,7 @@ CREATE DATABASE covidGDP_project_sql;
 
 ---
 
-## 📈 Casos de Uso
+## Casos de Uso
 
 * Análisis económico global post-pandemia
 * Data storytelling (BI dashboards)
@@ -292,7 +292,7 @@ CREATE DATABASE covidGDP_project_sql;
 
 ---
 
-## 🚀 Tecnologías
+## Tecnologías
 
 * SQL (MySQL compatible)
 * Data Warehouse Design
@@ -301,7 +301,7 @@ CREATE DATABASE covidGDP_project_sql;
 
 ---
 
-## 📌 Conclusiones
+## Conclusiones
 
 Este proyecto demuestra:
 
@@ -325,11 +325,11 @@ Este proyecto demuestra:
 
 ---
 
-## 👤 Autor
+## Autor
 
 Proyecto desarrollado como práctica avanzada de ingeniería de datos y analítica SQL.
 
-## 📫 Conéctate conmigo
+## Conéctate conmigo
 
 LinkedIn: https://www.linkedin.com/in/karen-camacho-verastegui/
 Portafolio: https://github.com/karen-JCV/
